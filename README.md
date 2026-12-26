@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="assets/elegant-logo.png" width="144" alt="Logotipo de Elegant Disc">
-  <h1>Elegant Disc</h1>
+  <img src="assets/clave-disc-logo.png" width="144" alt="Logo original de Clave Disc">
+  <h1>Clave Disc</h1>
   <p><strong>Reproductor de música para Android con streaming, descargas cifradas y un Discman analógico.</strong></p>
   <p>
     <img alt="Versión 1.1.0" src="https://img.shields.io/badge/versi%C3%B3n-1.1.0-E8C882?style=for-the-badge&labelColor=09090B">
@@ -8,11 +8,11 @@
     <a href="LICENSE"><img alt="Licencia GPL-3.0" src="https://img.shields.io/badge/licencia-GPL--3.0-E8C882?style=for-the-badge&labelColor=09090B"></a>
   </p>
   <p>
-    <a href="https://github.com/darwinsin822/ElegantDisc/releases/download/v1.1.0/ElegantDisc-android-1.1.0.apk"><img alt="Descargar Elegant Disc 1.1.0 para Android" src="https://img.shields.io/badge/Descargar%20APK-1.1.0-E8C882?style=for-the-badge&logo=android&logoColor=09090B&labelColor=09090B"></a>
+    <a href="https://github.com/florenciaamor36-ship-it/ClaveDisc/releases/latest"><img alt="Descargar Clave Disc 1.1.0 para Android" src="https://img.shields.io/badge/Descargar%20APK-1.1.0-E8C882?style=for-the-badge&logo=android&logoColor=09090B&labelColor=09090B"></a>
   </p>
 </div>
 
-Elegant Disc es una aplicación independiente para Android basada en [Elegant v14.0.7](https://github.com/darwinsin822/Elegant/releases/tag/v14.0.7). Usa el paquete `com.elegant.disc`, por lo que puede instalarse junto a Elegant con su propia biblioteca, ajustes y descargas.
+Clave Disc es una aplicación independiente para Android basada en [Elegant v14.0.7](https://github.com/darwinsin822/Elegant/releases/tag/v14.0.7). Usa el paquete `com.laclaveargentina.clavedisc`, por lo que puede instalarse junto a Elegant con su propia biblioteca, ajustes y descargas.
 
 ## Galería
 
@@ -31,6 +31,8 @@ Elegant Disc es una aplicación independiente para Android basada en [Elegant v1
   </tr>
 </table>
 
+> **Edición independiente de La Clave Argentina**, basada en el proyecto Elegant Disc de DarwinSin y distribuida bajo GPL-3.0. No es un producto oficial de Spotify, YouTube ni Google. Conserva la licencia, avisos de autoría y créditos de las obras originales.
+
 ## Qué incluye
 
 - **Discman:** vistoso reproductor negro con carátula giratoria, número de pista, controles físicos y paleta de diez colores. El color elegido se conserva entre sesiones.
@@ -46,14 +48,14 @@ Elegant Disc es una aplicación independiente para Android basada en [Elegant v1
 | | |
 | --- | --- |
 | **Última versión** | 1.1.0 (`versionCode 2`) |
-| **APK** | [ElegantDisc-android-1.1.0.apk](https://github.com/darwinsin822/ElegantDisc/releases/download/v1.1.0/ElegantDisc-android-1.1.0.apk) · 31,73 MB |
+| **APK** | [ElegantDisc-android-1.1.0.apk](https://github.com/florenciaamor36-ship-it/ClaveDisc/releases/latest) · 31,73 MB |
 | **Verificación** | `695f2d72bf399e71e5aede2d7f8d843044ec71a391bcf657f98cacb608149091` · [SHA256SUMS.txt](https://github.com/darwinsin822/ElegantDisc/releases/download/v1.1.0/SHA256SUMS.txt) |
 | **Requisitos** | Android 7 o posterior · ARM64 y ARMv7 |
-| **Paquete** | `com.elegant.disc` |
+| **Paquete** | `com.laclaveargentina.clavedisc` |
 
-También puedes consultar la [página de la versión 1.1.0](https://github.com/darwinsin822/ElegantDisc/releases/tag/v1.1.0) o descargar siempre la [última versión publicada](https://github.com/darwinsin822/ElegantDisc/releases/latest).
+También puedes consultar la [página de la versión 1.1.0](https://github.com/florenciaamor36-ship-it/ClaveDisc/releases/latest) o descargar siempre la [última versión publicada](https://github.com/florenciaamor36-ship-it/ClaveDisc/releases/latest).
 
-El APK está firmado con el mismo certificado que la versión 1.0.0. Instálalo sobre la versión anterior sin desinstalarla para conservar tus descargas cifradas. Si borras los datos de la aplicación o desinstalas Elegant Disc, tendrás que descargar el contenido otra vez.
+El APK está firmado con el mismo certificado que la versión 1.0.0. Instálalo sobre la versión anterior sin desinstalarla para conservar tus descargas cifradas. Si borras los datos de la aplicación o desinstalas Clave Disc, tendrás que descargar el contenido otra vez.
 
 ## Compilar
 
@@ -68,15 +70,15 @@ Consulta los [cambios](CHANGELOG.md), el [formato de almacenamiento sin conexió
 
 ## Créditos y licencia
 
-Elegant Disc es mantenido por [DarwinSin (Darwin Pinargote Franco)](https://github.com/darwinsin822) y deriva de Elegant v14.0.7. Integra y adapta componentes de los siguientes proyectos de código abierto bajo licencia **GNU GPL-3.0**. Esta tabla resume los créditos principales; los avisos de autoría y las licencias de terceros completos están en [NOTICE](NOTICE).
+Clave Disc es mantenido por [DarwinSin (Darwin Pinargote Franco)](https://github.com/darwinsin822) y deriva de Elegant v14.0.7. Integra y adapta componentes de los siguientes proyectos de código abierto bajo licencia **GNU GPL-3.0**. Esta tabla resume los créditos principales; los avisos de autoría y las licencias de terceros completos están en [NOTICE](NOTICE).
 
 | Proyecto | Autor / Titular | Repositorio | Lo que aporta |
 | --- | --- | --- | --- |
-| **Elegant** | DarwinSin (Darwin Pinargote Franco) | [darwinsin822/Elegant](https://github.com/darwinsin822/Elegant) | Código base de Elegant v14.0.7 sobre el que se construye Elegant Disc. Esta versión añade Discman, vinilo negro, Obsidian Gold, descargas cifradas AES-256-GCM y el paquete `com.elegant.disc`. |
+| **Elegant** | DarwinSin (Darwin Pinargote Franco) | [darwinsin822/Elegant](https://github.com/darwinsin822/Elegant) | Código base de Elegant v14.0.7 sobre el que se construye Clave Disc. Esta versión añade Discman, vinilo negro, Obsidian Gold, descargas cifradas AES-256-GCM y el paquete `com.laclaveargentina.clavedisc`. |
 | **MetroSpot** | DarwinSin (Darwin Pinargote Franco) | [darwinsin822/MetroSpot](https://github.com/darwinsin822/MetroSpot) | Base de streaming InnerTubeX, descargas sin conexión multi-motor, radio en vivo, letras sincronizadas y arquitectura Kotlin Multiplatform. |
 | **Metrolist** | Metrolist Project y colaboradores | [MetrolistGroup/Metrolist](https://github.com/MetrolistGroup/Metrolist) | Arquitectura Kotlin Multiplatform / Compose, base de datos, cola de reproducción y cliente de YouTube Music. |
 | **InnerTune** | Zion Huang (`@z-huang`) y colaboradores | [z-huang/InnerTune](https://github.com/z-huang/InnerTune) | Antecesor de Metrolist en la cadena de derivación: cliente de YouTube Music y núcleo InnerTube originales. |
-| **ReChord** | Marlon (`@dabestakoh`) y colaboradores | [dabestakoh/ReChord](https://github.com/dabestakoh/ReChord) | Inspiración visual e interfaz de los estilos Vinilo, Disco de arte y Póster, controles circulares flotantes y Audio Studio. Reimplementado y adaptado en Compose Multiplatform para Elegant Disc. |
+| **ReChord** | Marlon (`@dabestakoh`) y colaboradores | [dabestakoh/ReChord](https://github.com/dabestakoh/ReChord) | Inspiración visual e interfaz de los estilos Vinilo, Disco de arte y Póster, controles circulares flotantes y Audio Studio. Reimplementado y adaptado en Compose Multiplatform para Clave Disc. |
 | **BitChord** | Kushagra Singh (`@kushagrasinghx`) y colaboradores | [kushagrasinghx/BitChord](https://github.com/kushagrasinghx/BitChord) | Fundación técnica upstream de ReChord en la cadena de derivación de conceptos de reproducción, letras y audio. |
 
-El código y los recursos de Elegant Disc se distribuyen bajo **GNU General Public License v3.0**; consulta [LICENSE](LICENSE). Cada componente de terceros conserva su licencia y aviso de copyright original. Elegant Disc no está afiliado ni patrocinado por YouTube o Google.
+El código y los recursos de Clave Disc se distribuyen bajo **GNU General Public License v3.0**; consulta [LICENSE](LICENSE). Cada componente de terceros conserva su licencia y aviso de copyright original. Clave Disc no está afiliado ni patrocinado por YouTube o Google.
