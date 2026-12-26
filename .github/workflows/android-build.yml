@@ -38,6 +38,10 @@ jobs:
           ./gradlew :androidApp:assembleRelease --no-daemon --stacktrace
           cp androidApp/build/outputs/apk/release/*.apk "$RUNNER_TEMP/ClaveDisc-android-1.0.0.apk"
           sha256sum "$RUNNER_TEMP/ClaveDisc-android-1.0.0.apk" > "$RUNNER_TEMP/ClaveDisc-android-1.0.0.apk.sha256"
+      - name: Verify release package and cryptographic signature
+        run: |
+          "$ANDROID_HOME/build-tools/37.0.0/apksigner" verify --verbose --print-certs "$RUNNER_TEMP/ClaveDisc-android-1.0.0.apk"
+          "$ANDROID_HOME/build-tools/37.0.0/aapt" dump badging "$RUNNER_TEMP/ClaveDisc-android-1.0.0.apk" | grep -E "^package: name='com.laclaveargentina.clavedisc' versionCode='3' versionName='1.0.0'"
       - name: Remove temporary signing key
         if: always()
         run: rm -f "$KEYSTORE_PATH"
