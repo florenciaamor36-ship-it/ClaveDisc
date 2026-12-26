@@ -265,9 +265,9 @@ android {
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables.useSupportLibrary = true
-        // Ship only ARM ABIs (matching opusDecoder); strips emulator-only x86/x86_64 native libs.
+        // Build the first Clave Disc release for modern ARM64 phones to reduce APK size.
         ndk {
-            abiFilters += listOf("arm64-v8a", "armeabi-v7a")
+            abiFilters += listOf("arm64-v8a")
         }
 
         buildConfigField("Long", "DISCORD_APP_ID", "1447278780795064401L")
