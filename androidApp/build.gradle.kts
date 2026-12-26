@@ -257,10 +257,10 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.elegant.disc"
+        applicationId = "com.laclaveargentina.clavedisc"
         minSdk = 24
         targetSdk = 37
-        versionCode = 2
+        versionCode = 3
         versionName = appVersion
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
@@ -304,7 +304,7 @@ android {
             isShrinkResources = true
             ndk.debugSymbolLevel = "FULL"
             optimization.keepRules { ignoreFrom("com.materialkolor:material-kolor-android:5.0.1") }
-            manifestPlaceholders["appLabel"] = "Elegant Disc"
+            manifestPlaceholders["appLabel"] = "Clave Disc"
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro",
@@ -326,13 +326,13 @@ android {
         // IzzyOnDroid ships updates itself and must not carry Sentry or Lyprio credentials.
         create("izzy") {
             initWith(getByName("release"))
-            manifestPlaceholders["appLabel"] = "Elegant Disc"
+            manifestPlaceholders["appLabel"] = "Clave Disc"
             buildConfigField("Boolean", "UPDATER_ENABLED", "false")
             matchingFallbacks += "release"
         }
         debug {
             applicationIdSuffix = ".debug"
-            manifestPlaceholders["appLabel"] = "Elegant Disc Debug"
+            manifestPlaceholders["appLabel"] = "Clave Disc Debug"
         }
     }
 
