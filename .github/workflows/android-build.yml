@@ -1,4 +1,4 @@
-name: Clave Disc Android build
+name: Clave Disc Android release
 on:
   push:
     branches: [main]
@@ -9,6 +9,11 @@ jobs:
   android:
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    env:
+      KEYSTORE_PATH: ${{ runner.temp }}/clavedisc-release.p12
+      KEYSTORE_PASSWORD: ${{ secrets.CLAVEDISC_STORE_PASSWORD }}
+      KEY_ALIAS: clavedisc-release
+      KEY_PASSWORD: ${{ secrets.CLAVEDISC_STORE_PASSWORD }}
     steps:
       - name: Checkout Clave Disc and submodules
         uses: actions/checkout@v4
@@ -23,13 +28,21 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
       - name: Accept installed Android SDK licenses
         run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null || true
-      - name: Build Clave Disc APK
+      - name: Restore persistent release signing key
+        env:
+          KEYSTORE_BASE64: ${{ secrets.CLAVEDISC_KEYSTORE_B64 }}
+        run: echo "$KEYSTORE_BASE64" | base64 --decode > "$KEYSTORE_PATH"
+      - name: Build optimized signed release APK
         run: |
           chmod +x gradlew
-          ./gradlew :androidApp:assembleDebug --no-daemon --stacktrace
-      - name: Upload APK
+          ./gradlew :androidApp:assembleRelease --no-daemon --stacktrace
+          cp androidApp/build/outputs/apk/release/*.apk "$RUNNER_TEMP/ClaveDisc-android-1.0.0.apk"
+          sha256sum "$RUNNER_TEMP/ClaveDisc-android-1.0.0.apk" > "$RUNNER_TEMP/ClaveDisc-android-1.0.0.apk.sha256"
+      - name: Upload signed release APK
         uses: actions/upload-artifact@v4
         with:
-          name: ClaveDisc-debug
-          path: androidApp/build/outputs/apk/debug/*.apk
+          name: ClaveDisc-android-1.0.0
+          path: |
+            ${{ runner.temp }}/ClaveDisc-android-1.0.0.apk
+            ${{ runner.temp }}/ClaveDisc-android-1.0.0.apk.sha256
           if-no-files-found: error
