@@ -22,8 +22,8 @@
     <string name="discman_color_red">Vivid red</string>
     <string name="discman_color_turquoise">Turquoise</string>
     <string name="discman_color_magenta">Magenta</string>
-    <string name="app_name" translatable="false">Elegant Disc</string>
-    <string name="account_menu_license" translatable="false">GPL-3.0 Elegant Disc</string>
+    <string name="app_name" translatable="false">Clave Disc</string>
+    <string name="account_menu_license" translatable="false">GPL-3.0 Clave Disc</string>
     <!-- Translators: Apple mobile platform name displayed in application information. -->
     <!-- Translators: Navigation label for home in the multiple app screens. -->
     <string name="home">Home</string>
