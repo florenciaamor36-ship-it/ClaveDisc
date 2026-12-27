@@ -144,11 +144,11 @@ data class AboutContributor(
 object AboutContributors {
     val lead: AboutContributor =
         AboutContributor(
-            name = "Darwin",
+            name = "La Clave Argentina",
             role = AboutContributorRole.CREATOR,
-            githubHandle = "darwinsin822",
-            websiteUrl = "https://github.com/darwinsin822/ElegantDisc",
+            websiteUrl = "https://laclaveargentina.shop",
             avatarShape = AboutAvatarShape.COOKIE_9_SIDED,
+            customAvatarUrl = "https://raw.githubusercontent.com/florenciaamor36-ship-it/ClaveDisc/zapia/clavedisc-branding-refresh/assets/clave-disc-logo-rebrand.png",
         )
 
     val leads: List<AboutContributor> = emptyList()
@@ -172,11 +172,11 @@ data class AboutCommunityLink(
 
 val aboutCommunityLinks: List<AboutCommunityLink> =
     listOf(
-        AboutCommunityLink(AboutCommunityLinkKind.REPOSITORY, "https://github.com/darwinsin822/ElegantDisc"),
+        AboutCommunityLink(AboutCommunityLinkKind.REPOSITORY, "https://github.com/florenciaamor36-ship-it/ClaveDisc"),
     )
 
 val aboutLicenseLink: AboutCommunityLink =
-    AboutCommunityLink(AboutCommunityLinkKind.LICENSE, "https://github.com/darwinsin822/ElegantDisc/blob/main/LICENSE")
+    AboutCommunityLink(AboutCommunityLinkKind.LICENSE, "https://github.com/florenciaamor36-ship-it/ClaveDisc/blob/main/LICENSE")
 
 data class AboutScreenText(
     val title: String,

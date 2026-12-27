@@ -36,20 +36,20 @@ jobs:
         run: |
           chmod +x gradlew
           ./gradlew :androidApp:assembleRelease --no-daemon --stacktrace
-          cp androidApp/build/outputs/apk/release/*.apk "$RUNNER_TEMP/ClaveDisc-android-0.1.0.apk"
-          sha256sum "$RUNNER_TEMP/ClaveDisc-android-0.1.0.apk" > "$RUNNER_TEMP/ClaveDisc-android-0.1.0.apk.sha256"
+          cp androidApp/build/outputs/apk/release/*.apk "$RUNNER_TEMP/ClaveDisc-android-1.1.0.apk"
+          sha256sum "$RUNNER_TEMP/ClaveDisc-android-1.1.0.apk" > "$RUNNER_TEMP/ClaveDisc-android-1.1.0.apk.sha256"
       - name: Verify release package and cryptographic signature
         run: |
-          "$ANDROID_HOME/build-tools/37.0.0/apksigner" verify --verbose --print-certs "$RUNNER_TEMP/ClaveDisc-android-0.1.0.apk"
-          "$ANDROID_HOME/build-tools/37.0.0/aapt" dump badging "$RUNNER_TEMP/ClaveDisc-android-0.1.0.apk" | grep -E "^package: name='com.laclaveargentina.clavedisc' versionCode='4' versionName='0.1.0'"
+          "$ANDROID_HOME/build-tools/37.0.0/apksigner" verify --verbose --print-certs "$RUNNER_TEMP/ClaveDisc-android-1.1.0.apk"
+          "$ANDROID_HOME/build-tools/37.0.0/aapt" dump badging "$RUNNER_TEMP/ClaveDisc-android-1.1.0.apk" | grep -E "^package: name='com.laclaveargentina.clavedisc' versionCode='5' versionName='1.1.0'"
       - name: Remove temporary signing key
         if: always()
         run: rm -f "$KEYSTORE_PATH"
       - name: Upload signed release APK
         uses: actions/upload-artifact@v4
         with:
-          name: ClaveDisc-android-0.1.0
+          name: ClaveDisc-android-1.1.0
           path: |
-            ${{ runner.temp }}/ClaveDisc-android-0.1.0.apk
-            ${{ runner.temp }}/ClaveDisc-android-0.1.0.apk.sha256
+            ${{ runner.temp }}/ClaveDisc-android-1.1.0.apk
+            ${{ runner.temp }}/ClaveDisc-android-1.1.0.apk.sha256
           if-no-files-found: error

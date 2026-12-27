@@ -1,3 +1,12 @@
+# Changelog
+
+## 1.1.0 — La Clave Argentina
+- Rebranding visible a La Clave Disc.
+- Nuevo ícono de disco en negro y dorado, con variante adaptativa de Android.
+- Créditos de personalización y distribución a La Clave Argentina.
+- Conservación de atribución, LICENSE y NOTICE upstream bajo GPL-3.0.
+- Versión Android incrementada para permitir la actualización en el mismo paquete.
+
 # Elegant Disc
 
 ## 1.1.0 · Discman

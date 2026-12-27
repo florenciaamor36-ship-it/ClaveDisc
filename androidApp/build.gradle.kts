@@ -260,7 +260,7 @@ android {
         applicationId = "com.laclaveargentina.clavedisc"
         minSdk = 24
         targetSdk = 37
-        versionCode = 4
+        versionCode = 5
         versionName = appVersion
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
@@ -304,7 +304,7 @@ android {
             isShrinkResources = true
             ndk.debugSymbolLevel = "FULL"
             optimization.keepRules { ignoreFrom("com.materialkolor:material-kolor-android:5.0.1") }
-            manifestPlaceholders["appLabel"] = "Clave Disc"
+            manifestPlaceholders["appLabel"] = "La Clave Disc"
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro",
@@ -326,13 +326,13 @@ android {
         // IzzyOnDroid ships updates itself and must not carry Sentry or Lyprio credentials.
         create("izzy") {
             initWith(getByName("release"))
-            manifestPlaceholders["appLabel"] = "Clave Disc"
+            manifestPlaceholders["appLabel"] = "La Clave Disc"
             buildConfigField("Boolean", "UPDATER_ENABLED", "false")
             matchingFallbacks += "release"
         }
         debug {
             applicationIdSuffix = ".debug"
-            manifestPlaceholders["appLabel"] = "Clave Disc Debug"
+            manifestPlaceholders["appLabel"] = "La Clave Disc Debug"
         }
     }
 
