@@ -1,5 +1,6 @@
 name: Publish existing verified Clave Disc APK
 on:
+  workflow_dispatch:
   push:
     branches:
       - zapia/clavedisc-branding-refresh
