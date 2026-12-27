@@ -4,7 +4,7 @@ on:
     branches: [main]
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   android:
     runs-on: ubuntu-latest
@@ -53,3 +53,12 @@ jobs:
             ${{ runner.temp }}/ClaveDisc-android-1.1.0.apk
             ${{ runner.temp }}/ClaveDisc-android-1.1.0.apk.sha256
           if-no-files-found: error
+      - name: Publish signed APK to GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.1.0
+          name: La Clave Disc 1.1.0
+          files: |
+            ${{ runner.temp }}/ClaveDisc-android-1.1.0.apk
+            ${{ runner.temp }}/ClaveDisc-android-1.1.0.apk.sha256
+          fail_on_unmatched_files: true
