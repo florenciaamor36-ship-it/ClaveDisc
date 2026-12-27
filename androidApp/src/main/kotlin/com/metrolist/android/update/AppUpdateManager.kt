@@ -273,7 +273,7 @@ object AppUpdateManager {
                         }
                     if (!crashRecovery) Settings.shared.cachedAvailableUpdateJson = update?.let { json.encodeToString(it) }.orEmpty()
                     mutableState.value = if (update == null) AppUpdateState.UpToDate(now) else AppUpdateState.Available(update)
-                    if (update != null && notify && !crashRecovery) notifyAvailable(context, update)
+                    // Updates are checked and installed only from the manual Updates screen; avoid pop-up alerts.
                     update
                 }.getOrElse {
                     val cached = if (crashRecovery) null else cachedAvailableRelease()

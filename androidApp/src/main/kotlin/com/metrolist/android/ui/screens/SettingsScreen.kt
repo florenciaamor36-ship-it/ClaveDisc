@@ -407,24 +407,7 @@ fun SettingsScreen(
                                 formatFileSize(freeStorageSize),
                             )
                         },
-                    updateSummary =
-                        when {
-                            AppUpdateManager.isUpstreamUpdateBlocked -> {
-                                stringResource(Res.string.updates_blocked_summary)
-                            }
-
-                            appUpdateState is AppUpdateState.Available ||
-                                appUpdateState is AppUpdateState.Downloading ||
-                                appUpdateState is AppUpdateState.Downloaded ||
-                                (appUpdateState as? AppUpdateState.Error)?.release != null
-                            -> {
-                                stringResource(Res.string.settings_updates_available_description)
-                            }
-
-                            else -> {
-                                stringResource(Res.string.updates_no_updates)
-                            }
-                        },
+                    updateSummary = "",
                     availablePages = availablePages,
                     initialPage = initialPage,
                     externalPages = setOf(SettingsPageId.SUPPORTED_LINKS, SettingsPageId.SOUNDIIZ_TRANSFER),
